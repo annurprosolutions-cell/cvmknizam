@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MK Nizam - Chief Executive Officer | Energy Leader</title>
+    <!-- Tailwind CSS untuk gaya susun atur -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Pustaka html2pdf.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" xintegrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        executive: {
+                            900: '#0f172a', // Biru kelabu gelap
+                            800: '#1e293b',
+                            accent: '#d97706', // Warna Emas/Amber premium
+                            light: '#f8fafc'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Gaya asas untuk latar belakang web */
+        body {
+            background-color: #f1f5f9;
+        }
+        
+        /* Tajuk setiap seksyen */
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            height: 3px;
+            width: 40px;
+            background-color: #d97706; /* warna accent */
+        }
+
+        /* Garis masa untuk pengalaman kerja */
+        .timeline-container {
+            border-left: 2px solid #e2e8f0;
+            margin-left: 0.5rem;
+            padding-left: 1.5rem;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -31px; /* Kedudukan titik di atas garisan */
+            top: 4px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #d97706;
+            border: 2px solid #fff;
+            box-shadow: 0 0 0 2px #e2e8f0;
+        }
+
+        /* Tetapan Cetakan */
+        @media print {
+            @page { margin: 0; }
+            body { background-color: white; margin: 0; padding: 0; }
+            #cv-container { width: 100%; max-width: 210mm; margin: 0; box-shadow: none; }
+            .print-exact { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased font-sans print:bg-white print-exact relative">
+
+    <!-- Bekas Resume Saiz A4 (A4 Container) -->
+    <div id="cv-container" class="w-full max-w-[210mm] min-h-[297mm] mx-auto bg-white sm:my-10 sm:shadow-2xl overflow-hidden print:my-0 print:shadow-none flex flex-col print-exact">
+
+        <!-- Bahagian Pengepala (Header) -->
+        <header class="bg-executive-900 text-white pt-8 pb-6 px-8 relative overflow-hidden shrink-0">
+            <!-- Corak latar belakang -->
+            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#d97706 1px, transparent 1px); background-size: 30px 30px;"></div>
+            
+            <div class="relative z-10">
+                <h1 class="font-serif text-3xl md:text-4xl font-bold tracking-tight mb-1 uppercase">MK Nizam</h1>
+                <h2 class="text-base md:text-lg text-executive-accent font-medium tracking-wide mb-4">
+                    Chief Executive Officer | Energy Infrastructure & O&M Leader
+                </h2>
+                
+                <div class="flex flex-wrap gap-x-6 gap-y-2 text-[11px] md:text-xs text-slate-300">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-location-dot text-executive-accent"></i>
+                        <span>Nibong Tebal, Pulau Pinang</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-executive-accent"></i>
+                        <span>6012-4578285</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-envelope text-executive-accent"></i>
+                        <a href="mailto:mknizam@voltake.com" class="hover:text-white transition">mknizam@voltake.com</a>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-brands fa-linkedin text-executive-accent"></i>
+                        <a href="#" class="hover:text-white transition">Profil LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Kandungan Utama - Ditukar ke Flexbox untuk rendering PDF yang lebih kukuh -->
+        <div class="flex flex-col md:flex-row gap-6 p-6 md:p-8 flex-grow bg-white">
+            
+            <!-- Lajur Kiri: Maklumat Asas & Kompetensi -->
+            <aside class="w-full md:w-[33%] space-y-6">
+                
+                <!-- Kompetensi Teras -->
+                <div>
+                    <h3 class="text-base font-bold text-executive-900 section-title">Core Competencies</h3>
+                    
+                    <h4 class="font-semibold text-slate-700 mt-3 mb-2 text-[10px] uppercase tracking-wider">Strategic & Commercial</h4>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-[11px] font-medium border border-slate-200">Business Expansion</span>
+                        <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-[11px] font-medium border border-slate-200">P&L Ownership</span>
+                        <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-[11px] font-medium border border-slate-200">Revenue Growth</span>
+                        <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-[11px] font-medium border border-slate-200">Stakeholder Mgmt</span>
+                        <span class="bg-slate-100 text-slate-700 px-2 py-1 rounded text-[11px] font-medium border border-slate-200">Contract Negotiation</span>
+                    </div>
+
+                    <h4 class="font-semibold text-slate-700 mt-4 mb-2 text-[10px] uppercase tracking-wider">Operational & Technical</h4>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="bg-orange-50 text-executive-accent border-orange-100 px-2 py-1 rounded text-[11px] font-medium border">O&M – Solar & Power</span>
+                        <span class="bg-orange-50 text-executive-accent border-orange-100 px-2 py-1 rounded text-[11px] font-medium border">Asset Optimization</span>
+                        <span class="bg-orange-50 text-executive-accent border-orange-100 px-2 py-1 rounded text-[11px] font-medium border">SCADA & Grid</span>
+                        <span class="bg-orange-50 text-executive-accent border-orange-100 px-2 py-1 rounded text-[11px] font-medium border">132kV/33kV/11kV</span>
+                        <span class="bg-orange-50 text-executive-accent border-orange-100 px-2 py-1 rounded text-[11px] font-medium border">Protection Systems</span>
+                    </div>
+                </div>
+
+                <!-- Pendidikan & Sijil Profesional -->
+                <div>
+                    <h3 class="text-base font-bold text-executive-900 section-title">Education & Certs</h3>
+                    
+                    <div class="mb-4">
+                        <div class="flex items-start gap-2">
+                            <div class="mt-0.5 text-executive-accent text-xs"><i class="fa-solid fa-certificate"></i></div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-xs">Chargeman B4 (33kV)</h4>
+                                <p class="text-[11px] text-slate-500">Suruhanjaya Tenaga Malaysia</p>
+                                <p class="text-[10px] mt-1 text-slate-600 border-l-2 border-executive-accent pl-2 italic">Strategic Impact: Certified to manage high-voltage systems (Achieved at age 33).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex items-start gap-2">
+                            <div class="mt-0.5 text-executive-accent text-xs"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-xs">Diploma in Electrical Power Engineering</h4>
+                                <p class="text-[11px] text-slate-500">Politeknik Kulim</p>
+                                <p class="text-[10px] mt-1 text-slate-600 border-l-2 border-executive-accent pl-2 italic">Strategic Impact: Strong technical foundation in electrical systems & power engineering.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Petikan Posisi Profesional -->
+                <div class="bg-slate-50 p-4 rounded-lg border border-slate-200 relative">
+                    <i class="fa-solid fa-quote-left absolute top-2 right-2 text-xl text-slate-200"></i>
+                    <p class="text-[11px] leading-relaxed italic relative z-10 text-slate-600">
+                        <strong class="text-slate-800 block mb-1 not-italic">Professional Positioning:</strong>
+                        Recognized as a high-impact leader in the energy sector, combining deep technical expertise with commercial strategy. Proven ability to scale operations, optimize asset performance, and lead complex energy infrastructure projects while maintaining strict safety standards.
+                    </p>
+                </div>
+
+            </aside>
+
+            <!-- Lajur Kanan: Pengalaman Utama -->
+            <div class="w-full md:w-[67%] space-y-6">
+                
+                <!-- Ringkasan Eksekutif -->
+                <section>
+                    <h3 class="text-lg font-bold text-executive-900 section-title">Professional Summary</h3>
+                    <p class="text-[12px] text-slate-600 leading-relaxed text-justify">
+                        Senior energy executive with over <strong class="text-slate-800">10 years of leadership experience</strong> across conventional power generation and renewable energy sectors. Proven expertise in bridging technical engineering execution with commercial strategy to drive scalable, high-performance organizations. 
+                    </p>
+                    <p class="text-[12px] text-slate-600 leading-relaxed text-justify mt-1.5">
+                        Specializes in transforming operations into performance-driven O&M ecosystems by leveraging technical data, asset intelligence, and structured frameworks to improve reliability, optimize costs, and unlock new revenue streams. Recognized for integrating system-level engineering insight into strategic decision-making.
+                    </p>
+
+                    <!-- Kad Nilai Tambahan -->
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <div class="w-full sm:w-[calc(50%-0.25rem)] p-2.5 border border-slate-100 rounded-md bg-slate-50">
+                            <div class="flex items-center gap-2 mb-1">
+                                <i class="fa-solid fa-chart-line text-executive-accent text-sm"></i>
+                                <h4 class="font-bold text-slate-800 text-[11px]">Cost & Performance</h4>
+                            </div>
+                            <p class="text-[10px] text-slate-500 leading-tight">Optimize operational cost structures while significantly improving asset performance ratios.</p>
+                        </div>
+                        <div class="w-full sm:w-[calc(50%-0.25rem)] p-2.5 border border-slate-100 rounded-md bg-slate-50">
+                            <div class="flex items-center gap-2 mb-1">
+                                <i class="fa-solid fa-lightbulb text-executive-accent text-sm"></i>
+                                <h4 class="font-bold text-slate-800 text-[11px]">Commercialization</h4>
+                            </div>
+                            <p class="text-[10px] text-slate-500 leading-tight">Identify and commercialize high-value service segments like MV/HV and interconnection assets.</p>
+                        </div>
+                        <div class="w-full sm:w-[calc(50%-0.25rem)] p-2.5 border border-slate-100 rounded-md bg-slate-50">
+                            <div class="flex items-center gap-2 mb-1">
+                                <i class="fa-solid fa-money-bill-trend-up text-executive-accent text-sm"></i>
+                                <h4 class="font-bold text-slate-800 text-[11px]">Revenue Generation</h4>
+                            </div>
+                            <p class="text-[10px] text-slate-500 leading-tight">Convert O&M operations into scalable, recurring revenue engines.</p>
+                        </div>
+                        <div class="w-full sm:w-[calc(50%-0.25rem)] p-2.5 border border-slate-100 rounded-md bg-slate-50">
+                            <div class="flex items-center gap-2 mb-1">
+                                <i class="fa-solid fa-chess-knight text-executive-accent text-sm"></i>
+                                <h4 class="font-bold text-slate-800 text-[11px]">Strategic Alignment</h4>
+                            </div>
+                            <p class="text-[10px] text-slate-500 leading-tight">Align technical execution with long-term business scalability and market positioning.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Pengalaman Kerja -->
+                <section>
+                    <h3 class="text-lg font-bold text-executive-900 section-title">Executive Experience</h3>
+                    
+                    <div class="timeline-container">
+                        
+                        <!-- Pekerjaan 1 -->
+                        <div class="timeline-item">
+                            <h4 class="text-[14px] md:text-[15px] font-bold text-slate-800">Chief Executive Officer (CEO)</h4>
+                            <div class="text-executive-accent text-[11px] font-medium mb-2">
+                                <a href="https://www.voltake.com/" target="_blank" class="hover:underline">VOLTAKE ENERGY SERVICES</a>
+                                <span class="text-slate-400 ml-1">| 2015 – Present</span>
+                            </div>
+                            <ul class="space-y-1.5 text-[11px] md:text-[12px] text-slate-600">
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-angle-right text-executive-accent mt-0.5 text-[9px]"></i>
+                                    <span><strong>Strategic Leadership:</strong> Lead corporate strategy integrating technical operations with commercial growth initiatives. Drove transformation from early-stage operations into a structured, performance-driven O&M organization.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-angle-right text-executive-accent mt-0.5 text-[9px]"></i>
+                                    <span><strong>Operational Excellence:</strong> Oversee end-to-end O&M for solar and energy assets, ensuring high reliability and strict SLA compliance. Implement structured maintenance frameworks.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-angle-right text-executive-accent mt-0.5 text-[9px]"></i>
+                                    <span><strong>Commercial Impact:</strong> Develop high-margin service offerings and recurring revenue models. Negotiate and secure strategic contracts with key industry stakeholders.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-angle-right text-executive-accent mt-0.5 text-[9px]"></i>
+                                    <span><strong>Portfolio Growth:</strong> Scale solar asset management portfolio and expand service capabilities across renewable energy projects.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Pekerjaan 2 -->
+                        <div class="timeline-item">
+                            <h4 class="text-[14px] md:text-[15px] font-bold text-slate-800">Managing Director (Automotive Division)</h4>
+                            <div class="text-executive-accent text-[11px] font-medium mb-2">
+                                <a href="https://primafirstauto.com.my/" target="_blank" class="hover:underline">PRIMA FIRST AUTO SDN BHD</a>
+                                <span class="text-slate-400 ml-1">| 2015 – Present</span>
+                            </div>
+                            <ul class="space-y-1.5 text-[11px] md:text-[12px] text-slate-600">
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-angle-right text-executive-accent mt-0.5 text-[9px]"></i>
+                                    <span><strong>Business Expansion:</strong> Successfully expanded a single-branch operation into a 3-branch business network, including a strategic expansion into Perak.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-angle-right text-executive-accent mt-0.5 text-[9px]"></i>
+                                    <span><strong>Operational Improvement:</strong> Implemented structured operational processes and elevated overall service delivery standards.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-angle-right text-executive-accent mt-0.5 text-[9px]"></i>
+                                    <span><strong>Revenue Growth:</strong> Strengthened revenue generation through market adaptation and operational efficiency.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- Latar Belakang Teknikal -->
+                <section>
+                    <h3 class="text-lg font-bold text-executive-900 section-title">Technical Leadership & Background</h3>
+                    
+                    <div class="flex flex-wrap gap-2 mt-3">
+                        <div class="w-full sm:w-[calc(33.33%-0.35rem)] bg-white p-2.5 border border-slate-100 rounded-lg shadow-sm">
+                            <div class="text-executive-accent mb-1.5 text-base"><i class="fa-solid fa-tower-cell"></i></div>
+                            <h4 class="font-bold text-slate-800 text-[11px] mb-1">Grid Ops & SCADA</h4>
+                            <ul class="text-[10px] text-slate-500 list-disc pl-3 space-y-0.5">
+                                <li>Managed Distribution & Transmission Load Dispatch (220MW).</li>
+                                <li>Real-time monitoring & load balancing.</li>
+                            </ul>
+                        </div>
+
+                        <div class="w-full sm:w-[calc(33.33%-0.35rem)] bg-white p-2.5 border border-slate-100 rounded-lg shadow-sm">
+                            <div class="text-executive-accent mb-1.5 text-base"><i class="fa-solid fa-industry"></i></div>
+                            <h4 class="font-bold text-slate-800 text-[11px] mb-1">Power Generation</h4>
+                            <ul class="text-[10px] text-slate-500 list-disc pl-3 space-y-0.5">
+                                <li>Electrical Specialist for 350MW CCGT plant.</li>
+                                <li>T&C for 1200MW Supercritical Plant.</li>
+                            </ul>
+                        </div>
+
+                        <div class="w-full sm:w-[calc(33.33%-0.35rem)] bg-white p-2.5 border border-slate-100 rounded-lg shadow-sm">
+                            <div class="text-executive-accent mb-1.5 text-base"><i class="fa-solid fa-bolt"></i></div>
+                            <h4 class="font-bold text-slate-800 text-[11px] mb-1">MV/HV Infrastructure</h4>
+                            <ul class="text-[10px] text-slate-500 list-disc pl-3 space-y-0.5">
+                                <li>Hands-on with 132kV, 33kV, and 11kV systems.</li>
+                                <li>Executed preventive maintenance strategies.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Portfolio Projek -->
+                <section>
+                    <h3 class="text-lg font-bold text-executive-900 section-title">Project Portfolio</h3>
+                    
+                    <div class="flex flex-wrap gap-2 mb-2">
+                        <div class="w-full sm:w-[calc(50%-0.25rem)] flex items-center gap-2.5 p-2.5 border rounded-lg border-slate-100 bg-slate-50">
+                            <div class="bg-executive-900 text-white p-1 rounded text-[9px] font-bold w-9 text-center shrink-0">LSS</div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-[11px]">Large Scale Solar</h4>
+                                <p class="text-[10px] text-slate-500">Performance ratio optimization.</p>
+                            </div>
+                        </div>
+                        <div class="w-full sm:w-[calc(50%-0.25rem)] flex items-center gap-2.5 p-2.5 border rounded-lg border-slate-100 bg-slate-50">
+                            <div class="bg-executive-900 text-white p-1 rounded text-[9px] font-bold w-9 text-center shrink-0">BIO</div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-[11px]">Biogas Plants</h4>
+                                <p class="text-[10px] text-slate-500">Structured O&M frameworks.</p>
+                            </div>
+                        </div>
+                        <div class="w-full sm:w-[calc(50%-0.25rem)] flex items-center gap-2.5 p-2.5 border rounded-lg border-slate-100 bg-slate-50">
+                            <div class="bg-executive-900 text-white p-1 rounded text-[9px] font-bold w-9 text-center shrink-0">H2O</div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-[11px]">Mini Hydro</h4>
+                                <p class="text-[10px] text-slate-500">Managed asset lifecycles.</p>
+                            </div>
+                        </div>
+                        <div class="w-full sm:w-[calc(50%-0.25rem)] flex items-center gap-2.5 p-2.5 border rounded-lg border-slate-100 bg-slate-50">
+                            <div class="bg-executive-900 text-white p-1 rounded text-[9px] font-bold w-9 text-center shrink-0">THM</div>
+                            <div>
+                                <h4 class="font-bold text-slate-800 text-[11px]">Thermal Power</h4>
+                                <p class="text-[10px] text-slate-500">Analytics & downtime reduction.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+        
+    </div>
+
+    <!-- Butang Terapung Muat Turun PDF -->
+    <div id="pdfBtn" class="fixed bottom-8 right-8 bg-executive-accent text-white p-4 rounded-full shadow-2xl shadow-orange-900/50 cursor-grab hover:bg-yellow-600 transition-colors z-50 print:hidden flex items-center justify-center w-16 h-16 group" title="Klik untuk Muat Turun PDF" style="touch-action: none;">
+        <i class="fa-solid fa-download text-2xl pointer-events-none group-hover:scale-110 transition-transform"></i>
+    </div>
+
+    <!-- Modal Pratonton PDF & Loading -->
+    <div id="pdfModal" class="fixed inset-0 z-[100] hidden bg-slate-900/90 backdrop-blur-sm flex-col items-center justify-center p-4 sm:p-8">
+        
+        <!-- Status Memuatkan (Loading State) -->
+        <div id="loadingState" class="text-white flex flex-col items-center justify-center w-full h-full">
+            <i class="fa-solid fa-circle-notch fa-spin text-5xl mb-5 text-executive-accent"></i>
+            <h3 class="text-xl font-bold mb-2">Sedang Menjana PDF...</h3>
+            <p class="text-sm text-slate-300 text-center max-w-md">Sila tunggu sebentar sementara kami memastikan semua susun atur, jarak, dan saiz A4 dikira dengan tepat sebelum pratonton dipaparkan.</p>
+        </div>
+
+        <!-- Status Pratonton (Preview State) -->
+        <div id="previewState" class="hidden w-full h-full max-w-5xl bg-white rounded-xl overflow-hidden flex-col shadow-2xl relative">
+            <!-- Pengepala Modal -->
+            <div class="bg-executive-900 text-white px-4 py-3 sm:px-6 sm:py-4 flex flex-col sm:flex-row justify-between items-center shrink-0 gap-3">
+                <h3 class="font-bold text-lg flex items-center"><i class="fa-solid fa-file-pdf text-red-500 mr-2 text-xl"></i> Pratonton Resume</h3>
+                <div class="flex gap-2 w-full sm:w-auto">
+                    <button id="closeModalBtn" class="flex-1 sm:flex-none px-4 py-2 sm:py-2.5 bg-slate-700 hover:bg-slate-600 rounded-lg text-xs sm:text-sm font-medium transition">Batal</button>
+                    <button id="confirmDownloadBtn" class="flex-1 sm:flex-none px-4 py-2 sm:py-2.5 bg-executive-accent hover:bg-yellow-600 rounded-lg text-xs sm:text-sm font-medium transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-download"></i> Muat Turun
+                    </button>
+                </div>
+            </div>
+            <!-- Ruang Iframe Pratonton -->
+            <div class="flex-grow bg-slate-200 relative w-full h-full">
+                <iframe id="pdfPreviewFrame" class="absolute inset-0 w-full h-full border-0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skrip untuk Butang Terapung & Muat Turun (Dynamic Height Solution) -->
+    <script>
+        const dragItem = document.getElementById("pdfBtn");
+        let active = false;
+        let currentX, currentY, initialX, initialY;
+        let xOffset = 0, yOffset = 0;
+        let isClick = true; 
+        let currentPdfBlobUrl = null; // Menyimpan URL blob PDF sementara
+
+        // Mouse Events
+        dragItem.addEventListener("mousedown", dragStart, false);
+        document.addEventListener("mouseup", dragEnd, false);
+        document.addEventListener("mousemove", drag, false);
+
+        // Touch Events
+        dragItem.addEventListener("touchstart", dragStart, {passive: false});
+        document.addEventListener("touchend", dragEnd, false);
+        document.addEventListener("touchmove", drag, {passive: false});
+
+        function dragStart(e) {
+            isClick = true;
+            if (e.type === "touchstart") {
+                initialX = e.touches[0].clientX - xOffset;
+                initialY = e.touches[0].clientY - yOffset;
+            } else {
+                initialX = e.clientX - xOffset;
+                initialY = e.clientY - yOffset;
+            }
+
+            if (e.target === dragItem || dragItem.contains(e.target)) {
+                active = true;
+                dragItem.classList.remove("cursor-grab");
+                dragItem.classList.add("cursor-grabbing");
+            }
+        }
+
+        function dragEnd(e) {
+            initialX = currentX;
+            initialY = currentY;
+            active = false;
+            dragItem.classList.remove("cursor-grabbing");
+            dragItem.classList.add("cursor-grab");
+        }
+
+        function drag(e) {
+            if (active) {
+                isClick = false; 
+                e.preventDefault(); 
+                if (e.type === "touchmove") {
+                    currentX = e.touches[0].clientX - initialX;
+                    currentY = e.touches[0].clientY - initialY;
+                } else {
+                    currentX = e.clientX - initialX;
+                    currentY = e.clientY - initialY;
+                }
+                xOffset = currentX;
+                yOffset = currentY;
+                setTranslate(currentX, currentY, dragItem);
+            }
+        }
+
+        function setTranslate(xPos, yPos, el) {
+            el.style.transform = "translate3d(" + xPos + "px, " + yPos + "px, 0)";
+        }
+
+        // FUNGSI MUAT TURUN KEMAS KINI - PRATONTON & LOADING
+        dragItem.addEventListener("click", function(e) {
+            if(isClick) {
+                const element = document.getElementById('cv-container');
+                const modal = document.getElementById('pdfModal');
+                const loadingState = document.getElementById('loadingState');
+                const previewState = document.getElementById('previewState');
+                const previewFrame = document.getElementById('pdfPreviewFrame');
+                
+                // 1. Tunjukkan Modal & Paparan Loading
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                loadingState.classList.remove('hidden');
+                loadingState.classList.add('flex');
+                previewState.classList.add('hidden');
+                previewState.classList.remove('flex');
+                
+                // Simpan gaya asal supaya boleh dikembalikan selepas muat turun
+                const originalClass = element.className;
+                const originalCssText = element.style.cssText;
+                
+                // PENTING: Buang class 'mx-auto' untuk elak terpotong
+                element.classList.remove('sm:my-10', 'sm:shadow-2xl', 'mx-auto');
+                
+                // Paksa elemen ke bucu atas kiri skrin
+                element.style.position = 'absolute';
+                element.style.left = '0';
+                element.style.top = '0';
+                element.style.margin = '0';
+                element.style.zIndex = '-1'; // Letak di belakang modal sementara render
+                
+                // Beri masa DOM render kedudukan baharu sebelum kira saiz
+                setTimeout(() => {
+                    const widthPx = element.offsetWidth;
+                    const heightPx = element.offsetHeight;
+                    
+                    // Tetapan saiz dan margin
+                    const marginMm = 5; 
+                    const pdfWidth = 210; // Lebar standard A4
+                    const contentWidthMm = pdfWidth - (marginMm * 2); 
+                    
+                    const ratio = contentWidthMm / widthPx;
+                    const heightMm = Math.ceil(heightPx * ratio);
+                    
+                    // Ketinggian dinamik
+                    const pdfHeight = heightMm > (297 - (marginMm * 2)) ? heightMm + (marginMm * 2) : 297; 
+
+                    const opt = {
+                        margin:       marginMm,
+                        filename:     'MK_Nizam_Resume.pdf',
+                        image:        { type: 'jpeg', quality: 1.0 },
+                        html2canvas:  { 
+                            scale: 2, 
+                            useCORS: true,
+                            windowWidth: widthPx, 
+                            scrollX: 0,
+                            scrollY: 0,
+                            x: 0,
+                            y: 0
+                        },
+                        jsPDF:        { unit: 'mm', format: [pdfWidth, pdfHeight], orientation: 'portrait' }
+                    };
+
+                    // 2. Jana PDF sebagai objek BLOB (Bukan terus muat turun)
+                    html2pdf().set(opt).from(element).outputPdf('blob').then(function (pdfBlob) {
+                        
+                        // Kembalikan keadaan web seperti sedia kala
+                        element.className = originalClass;
+                        element.style.cssText = originalCssText;
+
+                        // Buat URL sementara untuk fail PDF
+                        if(currentPdfBlobUrl) URL.revokeObjectURL(currentPdfBlobUrl);
+                        currentPdfBlobUrl = URL.createObjectURL(pdfBlob);
+
+                        // 3. Masukkan fail ke dalam iframe pratonton
+                        previewFrame.src = currentPdfBlobUrl + '#toolbar=0';
+
+                        // Tukar dari skrin memuat kepada skrin pratonton
+                        loadingState.classList.remove('flex');
+                        loadingState.classList.add('hidden');
+                        previewState.classList.remove('hidden');
+                        previewState.classList.add('flex');
+                    });
+                }, 300); 
+            }
+        });
+
+        // FUNGSI BUTANG "MUAT TURUN SEKARANG" DI DALAM MODAL
+        document.getElementById('confirmDownloadBtn').addEventListener('click', function() {
+            if(currentPdfBlobUrl) {
+                const a = document.createElement('a');
+                a.href = currentPdfBlobUrl;
+                a.download = 'MK_Nizam_Resume.pdf';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+            }
+        });
+
+        // FUNGSI BUTANG "BATAL" / TUTUP MODAL
+        document.getElementById('closeModalBtn').addEventListener('click', function() {
+            document.getElementById('pdfModal').classList.add('hidden');
+            document.getElementById('pdfModal').classList.remove('flex');
+            document.getElementById('pdfPreviewFrame').src = '';
+            
+            // Bersihkan memori pelayar
+            if(currentPdfBlobUrl) {
+                URL.revokeObjectURL(currentPdfBlobUrl);
+                currentPdfBlobUrl = null;
+            }
+        });
+
+    </script>
+</body>
+</html>
